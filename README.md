@@ -139,7 +139,8 @@ Lean Canvas
 
 **Экран 4. Переписка**
 
-<img width="1400" height="566" alt="image" src="https://github.com/user-attachments/assets/b2921bde-5858-4def-98b3-f23350ddd285" />
+<img width="895" height="721" alt="image" src="https://github.com/user-attachments/assets/7f70e8fd-4d06-4b26-a9ac-5c37331cd257" />
+
 
 
 **Путь:** Карта → Информация → Геопроверка → Переписка.
