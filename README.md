@@ -209,7 +209,8 @@ Lean Canvas
 
 ## Схема C4
 
-<img width="1406" height="549" alt="image" src="https://github.com/user-attachments/assets/56caa071-b3a6-4ff4-ba48-9d28b099af02" />
+<img width="1435" height="749" alt="image" src="https://github.com/user-attachments/assets/fe8e1923-bb5a-4b94-b19b-85f77de1a963" />
+
 
 # Стек технологий:
 
